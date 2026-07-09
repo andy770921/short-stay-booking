@@ -1,0 +1,215 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/* ------------------------------------------------------------------ *
+ * Brand tokens — theme-independent.
+ * The map hero is a cinematic dark canvas in BOTH themes by design.
+ * ------------------------------------------------------------------ */
+:root {
+  --bg-void: #05090a;
+  --bg-base: #080d0f;
+  --surface-1: #0e1619;
+  --surface-2: #16252a;
+  --hairline: rgba(90, 180, 190, 0.14);
+  --grid: rgba(90, 210, 180, 0.06);
+  --scanline: rgba(120, 230, 200, 0.05);
+  --coast: #3e8494;
+  --coast-dim: #2a5a66;
+  --coast-glow: rgba(80, 180, 200, 0.3);
+  --green: #2feba4;
+  --green-core: #c8ffea;
+  --green-deep: #0e7a58;
+  --green-glow: rgba(47, 235, 164, 0.55);
+  --amber: #ffc63d;
+  --amber-core: #fff1c6;
+  --amber-deep: #c98a12;
+  --amber-glow: rgba(255, 198, 61, 0.55);
+  --text-hi: #e9f1f0;
+  --text-mid: #94a8a8;
+  --text-lo: #5a6e6e;
+  --text-on-amber: #0a0e0f;
+}
+
+/* ------------------------------------------------------------------ *
+ * shadcn tokens — LIGHT theme
+ * ------------------------------------------------------------------ */
+:root {
+  --radius: 0.625rem;
+  --background: #f2f6f6;
+  --foreground: #0a1214;
+  --card: #ffffff;
+  --card-foreground: #0a1214;
+  --popover: #ffffff;
+  --popover-foreground: #0a1214;
+  --primary: #0e9e6e;
+  --primary-foreground: #ffffff;
+  --secondary: #e3ecec;
+  --secondary-foreground: #0a1214;
+  --muted: #e3ecec;
+  --muted-foreground: #4f6a6a;
+  --accent: #d7f7ec;
+  --accent-foreground: #0a2a22;
+  --destructive: #dc2626;
+  --border: rgba(10, 45, 50, 0.12);
+  --input: rgba(10, 45, 50, 0.16);
+  --ring: #0e9e6e;
+}
+
+/* ------------------------------------------------------------------ *
+ * shadcn tokens — DARK theme (default experience)
+ * ------------------------------------------------------------------ */
+.dark {
+  --background: #080d0f;
+  --foreground: #e9f1f0;
+  --card: #0e1619;
+  --card-foreground: #e9f1f0;
+  --popover: #0e1619;
+  --popover-foreground: #e9f1f0;
+  --primary: #2feba4;
+  --primary-foreground: #05090a;
+  --secondary: #16252a;
+  --secondary-foreground: #e9f1f0;
+  --muted: #16252a;
+  --muted-foreground: #94a8a8;
+  --accent: #16252a;
+  --accent-foreground: #e9f1f0;
+  --destructive: #ef4444;
+  --border: rgba(90, 180, 190, 0.14);
+  --input: rgba(90, 180, 190, 0.18);
+  --ring: #2feba4;
+}
+
+/* ------------------------------------------------------------------ *
+ * Expose tokens to Tailwind v4 utilities
+ * ------------------------------------------------------------------ */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  /* brand accents usable as bg-green / text-amber / border-coast */
+  --color-green: var(--green);
+  --color-amber: var(--amber);
+  --color-coast: var(--coast);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --font-sans: var(--font-geist-sans), 'PingFang TC', 'Noto Sans TC', 'Noto Sans JP',
+    'Hiragino Sans', 'Microsoft JhengHei', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, 'SFMono-Regular', monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* ------------------------------------------------------------------ *
+ * Map ambient-loop keyframes (run on the compositor)
+ * ------------------------------------------------------------------ */
+@keyframes yc-flow {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes yc-breathe {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.14);
+    opacity: 1;
+  }
+}
+@keyframes yc-sonar {
+  0% {
+    transform: scale(0.4);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(2.6);
+    opacity: 0;
+  }
+}
+@keyframes yc-drift {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate(var(--dx, 12px), var(--dy, -18px));
+    opacity: 0.15;
+  }
+}
+@keyframes yc-scan {
+  0% {
+    transform: translateY(-30%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(130%);
+    opacity: 0;
+  }
+}
+@keyframes yc-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* Hide scrollbars on horizontal meta rows but keep them scrollable */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

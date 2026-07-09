@@ -1,0 +1,118 @@
+{
+  "brand": "KIWI House",
+  "tagline": "Wohnen im Puls der Stadt.",
+  "nav": {
+    "locations": "Standorte",
+    "neighborhood": "Umgebung",
+    "reserve": "Reservieren",
+    "contact": "Kontakt"
+  },
+  "header": {
+    "login": "Anmelden / Registrieren",
+    "toDark": "Dunkel",
+    "toLight": "Hell",
+    "language": "Sprache",
+    "menu": "Menü"
+  },
+  "locations": {
+    "title": "Wählen Sie Ihren Standort",
+    "subtitle": "Zwei Residenzen, ein unvergessliches Taichung.",
+    "hint": "Bewegen Sie den Zeiger über eine leuchtende Bake, um die Residenz zu sehen.",
+    "idleTitle": "Standort auswählen",
+    "idlePrompt": "Fahren Sie über eine Bake auf der Karte oder tippen Sie darauf, um jede Residenz zu entdecken.",
+    "coordinates": "Koordinaten",
+    "viewNeighborhood": "Umgebung ansehen",
+    "reserveNow": "Jetzt reservieren"
+  },
+  "neighborhood": {
+    "title": "Die Umgebung",
+    "subtitle": "Was jede Residenz umgibt.",
+    "amenities": "In der Residenz",
+    "transit": "Mobilität"
+  },
+  "reserve": {
+    "title": "Aufenthalt reservieren",
+    "subtitle": "Wählen Sie eine Residenz und Ihren Zeitraum.",
+    "property": "Residenz",
+    "selectProperty": "Residenz wählen",
+    "checkin": "Anreise",
+    "checkout": "Abreise",
+    "dates": "Zeitraum",
+    "selectDates": "Zeitraum wählen",
+    "nights": "Nächte",
+    "perNight": "Pro Nacht",
+    "total": "Gesamt",
+    "confirm": "Reservierung bestätigen",
+    "summaryEmpty": "Wählen Sie Residenz und Zeitraum, um den Gesamtpreis zu sehen.",
+    "confirmed": "Reservierung in der Konsole protokolliert.",
+    "night_one": "{{count}} Nacht",
+    "night_other": "{{count}} Nächte"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Fragen zu einem Aufenthalt? Schreiben Sie uns.",
+    "email": "E-Mail",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "subjectPlaceholder": "Wie können wir helfen?",
+    "messagePlaceholder": "Schreiben Sie Ihre Nachricht…",
+    "send": "Nachricht senden",
+    "sent": "Danke — Ihre Nachricht ist bereit (nur Demo)."
+  },
+  "common": { "currency": "NT$" },
+  "languages": {
+    "zh": "中文",
+    "en": "English",
+    "ja": "日本語",
+    "fr": "Français",
+    "de": "Deutsch"
+  },
+  "property": {
+    "civic-skyline": {
+      "name": "Civic Skyline",
+      "district": "Bezirk Xitun, Taichung",
+      "address": "Shizheng-Straße, Bezirk Xitun, Taichung",
+      "tagline": "Hoch über der Skyline des 7. Bezirks.",
+      "short": "Eine möblierte Wohnung im Hochhaus, nur wenige Schritte vom neuen Bürgerzentrum, den Luxuskaufhäusern und dem National Taichung Theater entfernt.",
+      "env": [
+        "Civic Skyline liegt im Herzen des 7. Sanierungsgebiets – dem modernsten Viertel Taichungs, wo Glastürme, breite Boulevards und öffentliche Kunst die Skyline prägen.",
+        "Zu Fuß erreichen Sie Shin Kong Mitsukoshi, das Kaufhaus Far Eastern, die Buchhandlung Eslite und das Pritzker-prämierte National Taichung Theater; der Maple-Garden-Park und Cafés am Flussufer liegen ganz in der Nähe."
+      ],
+      "amenities": [
+        "Bodentiefe Fenster mit Stadtblick",
+        "Voll ausgestattete Küche",
+        "Schnelles WLAN",
+        "Smart Lock",
+        "Waschtrockner",
+        "Privater Balkon"
+      ],
+      "transit": [
+        "5 Gehminuten zur MRT Shui'an Temple (grüne Linie)",
+        "10 Fahrminuten zur Schnellstraße 74 und Autobahn 1"
+      ]
+    },
+    "sanhe-courtyard": {
+      "name": "Sanhe Courtyard",
+      "district": "Bezirk Nantun, Taichung",
+      "address": "Sanhe-Straße, Bezirk Nantun, Taichung",
+      "tagline": "Altstadtruhe, wenige Minuten zum Park.",
+      "short": "Ein helles, ruhiges Zuhause, nur einen kurzen Spaziergang vom Wenxin-Waldpark und der historischen Altstadt von Nantun entfernt.",
+      "env": [
+        "Sanhe Courtyard liegt in Nantun, der Wiege Taichungs, wo jahrhundertealte Tempel und eine lebhafte Altstadtgasse neben grünen, gelassenen Vierteln stehen.",
+        "Der Wenxin-Waldpark, der Grünzug am Maple Creek und der Markt am Wanhe-Tempel sind schnell erreichbar, und die traditionellen Bäckereien der Altstadt von Nantun sind bei Einheimischen beliebt."
+      ],
+      "amenities": [
+        "Helles, ruhiges Interieur",
+        "Voll ausgestattete Küche",
+        "Schnelles WLAN",
+        "Smart Lock",
+        "Waschtrockner",
+        "Fahrradfreundlich"
+      ],
+      "transit": [
+        "Nahe Wuquan W. Rd und Yingcai Rd",
+        "8 Fahrminuten zur Schnellstraße 74; Busse zum THSR-Bahnhof Taichung"
+      ]
+    }
+  }
+}

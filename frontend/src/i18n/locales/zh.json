@@ -1,0 +1,111 @@
+{
+  "brand": "KIWI House",
+  "tagline": "入住城市的脈動。",
+  "nav": {
+    "locations": "地點選擇",
+    "neighborhood": "環境介紹",
+    "reserve": "時間預訂",
+    "contact": "聯絡我們"
+  },
+  "header": {
+    "login": "登入 / 註冊",
+    "toDark": "深色",
+    "toLight": "淺色",
+    "language": "語言",
+    "menu": "選單"
+  },
+  "locations": {
+    "title": "選擇您的據點",
+    "subtitle": "兩處寓所，一場難忘的台中。",
+    "hint": "將游標移到發光的座標點即可預覽寓所。",
+    "idleTitle": "選擇一個地點",
+    "idlePrompt": "在地圖上移動游標或點擊座標點，探索每一處寓所。",
+    "coordinates": "座標",
+    "viewNeighborhood": "查看周邊環境",
+    "reserveNow": "立即預訂"
+  },
+  "neighborhood": {
+    "title": "周邊環境",
+    "subtitle": "每處寓所的周邊風景。",
+    "amenities": "寓所設備",
+    "transit": "交通方式"
+  },
+  "reserve": {
+    "title": "預訂您的住宿",
+    "subtitle": "選擇寓所與入住日期。",
+    "property": "寓所",
+    "selectProperty": "選擇寓所",
+    "checkin": "入住",
+    "checkout": "退房",
+    "dates": "日期",
+    "selectDates": "選擇日期",
+    "nights": "晚數",
+    "perNight": "每晚",
+    "total": "總計",
+    "confirm": "確認預訂",
+    "summaryEmpty": "選擇寓所與日期以查看總價。",
+    "confirmed": "預訂資訊已輸出至主控台。",
+    "night_other": "{{count}} 晚"
+  },
+  "contact": {
+    "title": "聯絡我們",
+    "subtitle": "對住宿有任何疑問嗎？留言給我們。",
+    "email": "電子郵件",
+    "subject": "主旨",
+    "message": "訊息",
+    "subjectPlaceholder": "有什麼可以協助您的？",
+    "messagePlaceholder": "寫下您的訊息…",
+    "send": "送出訊息",
+    "sent": "感謝您 — 訊息已備妥（僅為展示）。"
+  },
+  "common": { "currency": "NT$" },
+  "languages": {
+    "zh": "中文",
+    "en": "English",
+    "ja": "日本語",
+    "fr": "Français",
+    "de": "Deutsch"
+  },
+  "property": {
+    "civic-skyline": {
+      "name": "市政一號院",
+      "district": "台中市西屯區",
+      "address": "台中市西屯區市政路",
+      "tagline": "俯瞰七期的天際線。",
+      "short": "位於新市政中心、精品百貨與國家歌劇院旁的精裝高樓寓所。",
+      "env": [
+        "市政一號院坐落於七期重劃區核心 — 台中最現代的區域，玻璃帷幕大樓、寬闊林蔭大道與公共藝術共構天際線。",
+        "步行即可抵達新光三越、遠東百貨、誠品與榮獲普立茲克獎的國家歌劇院，秋紅谷與河岸咖啡也近在咫尺。"
+      ],
+      "amenities": [
+        "落地窗城市景觀",
+        "完整廚房",
+        "高速 Wi-Fi",
+        "智慧電子鎖",
+        "洗脫烘衣機",
+        "私人陽台"
+      ],
+      "transit": ["步行 5 分鐘至水安宮站（綠線）", "開車 10 分鐘上台 74 線與國道一號"]
+    },
+    "sanhe-courtyard": {
+      "name": "三和小院",
+      "district": "台中市南屯區",
+      "address": "臺中市南屯區三厝里三和街",
+      "tagline": "老城的靜謐，離公園只有幾分鐘。",
+      "short": "鄰近文心森林公園與南屯老街、明亮而寧靜的寓所。",
+      "env": [
+        "三和小院位於台中發源地南屯（犁頭店），百年廟宇與熱鬧老街和綠意盎然的現代街區比鄰而居。",
+        "文心森林公園、麻園頭溪綠廊與萬和宮市集都在附近，南屯老街的傳統糕餅更是在地人的最愛。"
+      ],
+      "amenities": [
+        "明亮寧靜的空間",
+        "完整廚房",
+        "高速 Wi-Fi",
+        "智慧電子鎖",
+        "洗脫烘衣機",
+        "單車友善"
+      ],
+      "transit": ["鄰近五權西路與英才路", "開車 8 分鐘上台 74 線；公車可達高鐵台中站"]
+    }
+  }
+}

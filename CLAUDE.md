@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-Fullstack monorepo with Next.js frontend and NestJS backend. Uses npm workspaces + Turborepo for unified dependency management.
+Fullstack monorepo with Next.js frontend and NestJS backend. Uses npm workspaces + Turborepo for unified dependency management. The frontend currently implements **KIWI House** (FEAT-1), a frontend-only Taichung short-stay site — see the Frontend App section below.
 
 ```
 ├── frontend/           # Next.js 15 (App Router) + TanStack Query + Jest — port 3001
@@ -44,11 +44,13 @@ cd backend  && npx jest src/path/to/file.spec.ts
 
 ### Request Flow
 
-Frontend home page → `useHealth()` (TanStack Query) → fetches `${NEXT_PUBLIC_API_URL}/api/health` → NestJS controller returns `HealthResponse` (shared type).
+The home page (`frontend/src/app/page.tsx`) renders the **KIWI House** single-page app (`components/site-shell.tsx`) — client-side, no backend calls. See the Frontend App section.
 
-- **API client**: `frontend/src/utils/fetchers/fetchers.client.ts` constructs URLs from `NEXT_PUBLIC_API_URL` (default: `http://localhost:3000`)
-- **TanStack Query provider**: `frontend/src/app/providers.tsx` — wraps app, passes default fetch function
-- **Query hooks**: `frontend/src/queries/` — use shared types for response typing
+The original health-check demo remains as reference boilerplate (not used by the home page):
+
+- `useHealth()` (TanStack Query) → `${NEXT_PUBLIC_API_URL}/api/health` → NestJS returns `HealthResponse` (shared type)
+- **API client / fetchers**: `frontend/src/utils/fetchers/*` construct URLs from `NEXT_PUBLIC_API_URL` (default: `http://localhost:3000`)
+- **Providers**: `frontend/src/app/providers.tsx` — wraps app in `ThemeProvider` (next-themes) + `I18nextProvider` + `TanStackQueryProvider`
 
 ### Shared Types
 
@@ -69,6 +71,34 @@ Import as: `import { HealthResponse } from '@repo/shared'`
 Copy `.env.example` to `.env` in each workspace before running:
 - `backend/.env` — `NODE_ENV`, `PORT` (default 3000)
 - `frontend/.env.local` — `NEXT_PUBLIC_API_URL` (default `http://localhost:3000`)
+
+## Frontend App — KIWI House (FEAT-1)
+
+Dark tech-aesthetic short-stay site for two Taichung residences. Frontend-only. Entry:
+`app/page.tsx` → `components/site-shell.tsx` (owns the active tab + cross-tab navigation via
+`components/site-context.tsx`). PRD & plan in `documents/FEAT-1/`.
+
+**Added on top of the boilerplate:** Tailwind v4 + shadcn/ui (`components/ui/`), Framer Motion,
+react-i18next, next-themes, react-day-picker (via shadcn `Calendar`), and `d3-geo` +
+`topojson-client` + `taiwan-atlas` (map — build-time only).
+
+- **Tabs** (`components/tabs/`): `locations` (map hero), `neighborhood`, `reserve`, `contact`.
+- **Map hero** (`features/locations/`): `taiwan-map.tsx` (layered SVG: outline, glowing
+  Taichung boundary + flowing comet, beacons), `beacon.tsx` (one interactive point),
+  `property-panel.tsx` (reveal panel). Geometry is **generated** — do NOT hand-edit
+  `features/locations/map-data.ts`; run `node scripts/generate-map.mjs`. Beacon pins live in
+  `lib/properties.ts` and are stylized (the two districts overlap at island scale); the panel
+  shows real coordinates.
+- **i18n**: `src/i18n/index.ts` (react-i18next, `zh` default/fallback, no locale routing);
+  strings in `src/i18n/locales/{zh,en,ja,fr,de}.json`. Server + first client render use `zh`;
+  the stored locale is applied on mount in `providers.tsx` to avoid hydration mismatch.
+- **Theme**: next-themes, `attribute="class"`, `defaultTheme="dark"`. Tokens (shadcn + brand
+  map colors) in `app/globals.css`; `<html suppressHydrationWarning>` in `layout.tsx`.
+- **Images**: bundled in `public/images/` (placeholders). `next.config.ts` sets
+  `images.unoptimized: true` so photos serve directly from `/public` (no `/_next/image`
+  optimizer) and render in any environment.
+- **Booking**: `reserve-tab.tsx` computes `nights × NT$2,000` and `console.log`s the
+  reservation on confirm — no backend, no persistence.
 
 ## Code Style
 

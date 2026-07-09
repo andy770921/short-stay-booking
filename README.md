@@ -4,7 +4,7 @@ A fullstack monorepo with Next.js frontend and NestJS backend, optimized for Cla
 
 ## Features
 
-- **Frontend**: Next.js 15 (App Router) + TypeScript + TanStack Query v5 + Jest
+- **Frontend**: Next.js 15 (App Router) + TypeScript + Tailwind v4 + shadcn/ui + Framer Motion + react-i18next + TanStack Query v5 + Jest — currently implements the **KIWI House** short-stay site (see below)
 - **Backend**: NestJS 11 + TypeScript + Jest
 - **Shared**: `@repo/shared` — TypeScript types shared between FE and BE
 - **Tooling**: ESLint + Prettier + Turborepo
@@ -27,6 +27,34 @@ npm run test
 # Lint code
 npm run lint
 ```
+
+## KIWI House — Taichung short-stay site (FEAT-1)
+
+The frontend currently implements **KIWI House**, a dark, tech-aesthetic short-stay / B&B
+marketing site for two Taichung residences. Frontend-only — no backend required.
+
+- **Locations** — an animated SVG map of Taiwan with a glowing Taichung boundary and two
+  interactive "beacons"; hover/tap ignites a beacon and reveals that residence.
+- **Neighborhood** — illustrated descriptions of each residence's surroundings.
+- **Reserve** — pick a residence + date range; the total (NT$2,000/night) is logged to the
+  browser console (no backend).
+- **Contact** — email + subject + message.
+- **i18n** in 5 languages (中文 default, English, 日本語, Français, Deutsch) from static JSON.
+- **Dark/light** theme (dark by default) + language switcher in the header.
+
+Full PRD & plan: [`documents/FEAT-1/`](documents/FEAT-1/).
+
+### Map data
+
+The Taiwan/Taichung map is pre-rendered to static SVG paths at build time so the heavy
+TopoJSON never ships to the browser. Regenerate after changing coordinates:
+
+```bash
+cd frontend && node scripts/generate-map.mjs   # → src/features/locations/map-data.ts
+```
+
+Boundaries: `taiwan-atlas` (MIT) — © 內政部 (Taiwan Ministry of the Interior) open data.
+Photos in `frontend/public/images/` are placeholders — swap for real photography.
 
 ## Project Structure
 

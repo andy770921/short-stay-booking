@@ -4,6 +4,10 @@ import type { NextConfig } from 'next';
 const nextConfig: NextConfig = {
   outputFileTracingRoot: path.join(__dirname, '../'),
   transpilePackages: ['lodash-es'],
+  // Serve bundled /public images directly instead of via the on-demand
+  // /_next/image optimizer, so property photos render reliably in every
+  // environment (dev, `next start`, and static hosts).
+  images: { unoptimized: true },
   eslint: {
     // Linting is handled at the monorepo root via `npm run lint`.
     // next build should not duplicate it (root .eslintrc.js paths don't

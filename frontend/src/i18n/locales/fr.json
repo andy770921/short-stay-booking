@@ -1,0 +1,118 @@
+{
+  "brand": "KIWI House",
+  "tagline": "Vivez au rythme de la ville.",
+  "nav": {
+    "locations": "Emplacements",
+    "neighborhood": "Le quartier",
+    "reserve": "Réserver",
+    "contact": "Contact"
+  },
+  "header": {
+    "login": "Connexion / Inscription",
+    "toDark": "Sombre",
+    "toLight": "Clair",
+    "language": "Langue",
+    "menu": "Menu"
+  },
+  "locations": {
+    "title": "Choisissez votre emplacement",
+    "subtitle": "Deux résidences, un Taichung inoubliable.",
+    "hint": "Survolez une balise lumineuse pour découvrir la résidence.",
+    "idleTitle": "Sélectionnez un emplacement",
+    "idlePrompt": "Survolez ou touchez une balise sur la carte pour explorer chaque résidence.",
+    "coordinates": "Coordonnées",
+    "viewNeighborhood": "Voir le quartier",
+    "reserveNow": "Réserver"
+  },
+  "neighborhood": {
+    "title": "Le quartier",
+    "subtitle": "Ce qui entoure chaque résidence.",
+    "amenities": "Dans la résidence",
+    "transit": "Se déplacer"
+  },
+  "reserve": {
+    "title": "Réservez votre séjour",
+    "subtitle": "Choisissez une résidence et vos dates.",
+    "property": "Résidence",
+    "selectProperty": "Choisir une résidence",
+    "checkin": "Arrivée",
+    "checkout": "Départ",
+    "dates": "Dates",
+    "selectDates": "Choisissez vos dates",
+    "nights": "Nuits",
+    "perNight": "Par nuit",
+    "total": "Total",
+    "confirm": "Confirmer la réservation",
+    "summaryEmpty": "Choisissez une résidence et des dates pour voir le total.",
+    "confirmed": "Réservation enregistrée dans la console.",
+    "night_one": "{{count}} nuit",
+    "night_other": "{{count}} nuits"
+  },
+  "contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Une question sur un séjour ? Écrivez-nous.",
+    "email": "E-mail",
+    "subject": "Objet",
+    "message": "Message",
+    "subjectPlaceholder": "Comment pouvons-nous aider ?",
+    "messagePlaceholder": "Écrivez votre message…",
+    "send": "Envoyer le message",
+    "sent": "Merci — votre message est prêt (démo uniquement)."
+  },
+  "common": { "currency": "NT$" },
+  "languages": {
+    "zh": "中文",
+    "en": "English",
+    "ja": "日本語",
+    "fr": "Français",
+    "de": "Deutsch"
+  },
+  "property": {
+    "civic-skyline": {
+      "name": "Civic Skyline",
+      "district": "District de Xitun, Taichung",
+      "address": "Rue Shizheng, district de Xitun, Taichung",
+      "tagline": "Au-dessus des tours du 7e district.",
+      "short": "Un appartement meublé en hauteur, à quelques pas du nouveau centre civique, des grands magasins de luxe et de l'Opéra national de Taichung.",
+      "env": [
+        "Civic Skyline se trouve au cœur du 7e district de réaménagement, le quartier le plus moderne de Taichung, où tours de verre, larges avenues et art public dessinent l'horizon.",
+        "À quelques minutes à pied : Shin Kong Mitsukoshi, le grand magasin Far Eastern, la librairie Eslite et l'Opéra national de Taichung primé au Pritzker, avec le parc Maple Garden et les cafés au bord de l'eau tout près."
+      ],
+      "amenities": [
+        "Vues sur la ville, baies vitrées",
+        "Cuisine équipée",
+        "Wi-Fi rapide",
+        "Serrure connectée",
+        "Lave-linge séchant",
+        "Balcon privé"
+      ],
+      "transit": [
+        "5 min à pied du métro Shui'an Temple (ligne verte)",
+        "10 min en voiture de la voie rapide 74 et de l'autoroute 1"
+      ]
+    },
+    "sanhe-courtyard": {
+      "name": "Sanhe Courtyard",
+      "district": "District de Nantun, Taichung",
+      "address": "Rue Sanhe, district de Nantun, Taichung",
+      "tagline": "Le calme de la vieille ville, à deux pas du parc.",
+      "short": "Une maison lumineuse et paisible, à courte distance du parc forestier Wenxin et de la vieille rue historique de Nantun.",
+      "env": [
+        "Sanhe Courtyard est situé à Nantun, le berceau de Taichung, où des temples centenaires et une vieille rue animée côtoient des quartiers verdoyants et paisibles.",
+        "Le parc forestier Wenxin, la coulée verte de Maple Creek et le marché du temple Wanhe sont tout proches, et les pâtisseries traditionnelles de la vieille rue de Nantun font le bonheur des habitants."
+      ],
+      "amenities": [
+        "Intérieur lumineux et calme",
+        "Cuisine équipée",
+        "Wi-Fi rapide",
+        "Serrure connectée",
+        "Lave-linge séchant",
+        "Adapté aux vélos"
+      ],
+      "transit": [
+        "Près de la rue Wuquan O. et de la rue Yingcai",
+        "8 min en voiture de la voie rapide 74 ; bus vers la gare THSR de Taichung"
+      ]
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "brand": "KIWI House",
+  "tagline": "Stay in the pulse of the city.",
+  "nav": {
+    "locations": "Locations",
+    "neighborhood": "Neighborhood",
+    "reserve": "Reserve",
+    "contact": "Contact"
+  },
+  "header": {
+    "login": "Log in / Sign up",
+    "toDark": "Dark",
+    "toLight": "Light",
+    "language": "Language",
+    "menu": "Menu"
+  },
+  "locations": {
+    "title": "Choose your location",
+    "subtitle": "Two residences, one unforgettable Taichung.",
+    "hint": "Hover a glowing beacon to preview the residence.",
+    "idleTitle": "Select a location",
+    "idlePrompt": "Hover or tap a beacon on the map to explore each residence.",
+    "coordinates": "Coordinates",
+    "viewNeighborhood": "View neighborhood",
+    "reserveNow": "Reserve now"
+  },
+  "neighborhood": {
+    "title": "The neighborhood",
+    "subtitle": "What surrounds each residence.",
+    "amenities": "In the residence",
+    "transit": "Getting around"
+  },
+  "reserve": {
+    "title": "Reserve your stay",
+    "subtitle": "Pick a residence and your dates.",
+    "property": "Residence",
+    "selectProperty": "Select a residence",
+    "checkin": "Check-in",
+    "checkout": "Check-out",
+    "dates": "Dates",
+    "selectDates": "Select your dates",
+    "nights": "Nights",
+    "perNight": "Per night",
+    "total": "Total",
+    "confirm": "Confirm reservation",
+    "summaryEmpty": "Choose a residence and dates to see your total.",
+    "confirmed": "Reservation logged to the console.",
+    "night_one": "{{count}} night",
+    "night_other": "{{count}} nights"
+  },
+  "contact": {
+    "title": "Contact us",
+    "subtitle": "Questions about a stay? Send us a note.",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "subjectPlaceholder": "How can we help?",
+    "messagePlaceholder": "Write your message…",
+    "send": "Send message",
+    "sent": "Thanks — your message is ready (demo only)."
+  },
+  "common": { "currency": "NT$" },
+  "languages": {
+    "zh": "中文",
+    "en": "English",
+    "ja": "日本語",
+    "fr": "Français",
+    "de": "Deutsch"
+  },
+  "property": {
+    "civic-skyline": {
+      "name": "Civic Skyline Residence",
+      "district": "Xitun District, Taichung",
+      "address": "Shizheng Rd, Xitun District, Taichung",
+      "tagline": "High above the 7th Zone skyline.",
+      "short": "A furnished high-rise moments from the New Civic Center, luxury malls and the National Taichung Theater.",
+      "env": [
+        "Civic Skyline sits in the heart of the 7th Redevelopment Zone — Taichung's most modern district, where glass towers, wide boulevards and public art frame the skyline.",
+        "A short walk brings you to Shin Kong Mitsukoshi, the Far Eastern department store, Eslite and the Pritzker-winning National Taichung Theater, with Maple Garden park and riverside cafés close by."
+      ],
+      "amenities": [
+        "Floor-to-ceiling city views",
+        "Full kitchen",
+        "Fast Wi-Fi",
+        "Smart lock",
+        "Washer & dryer",
+        "Private balcony"
+      ],
+      "transit": [
+        "5-min walk to Shui'an Temple MRT (Green Line)",
+        "10-min drive to Highway 74 & National Freeway 1"
+      ]
+    },
+    "sanhe-courtyard": {
+      "name": "Sanhe Courtyard",
+      "district": "Nantun District, Taichung",
+      "address": "Sanhe St, Nantun District, Taichung",
+      "tagline": "Old-town calm, minutes from the park.",
+      "short": "A quiet, light-filled home a short stroll from Wenxin Forest Park and historic Nantun Old Street.",
+      "env": [
+        "Sanhe Courtyard is set in Nantun, the birthplace of Taichung, where century-old temples and a lively old street sit beside leafy, easy-going neighborhoods.",
+        "Wenxin Forest Park, the Maple Creek greenway and the Wanhe Temple market are all within easy reach, and the traditional bakeries of Nantun Old Street are a local favorite."
+      ],
+      "amenities": [
+        "Bright, calm interior",
+        "Full kitchen",
+        "Fast Wi-Fi",
+        "Smart lock",
+        "Washer & dryer",
+        "Bicycle-friendly"
+      ],
+      "transit": [
+        "Near Wuquan W. Rd & Yingcai Rd",
+        "8-min drive to Highway 74; buses to Taichung HSR"
+      ]
+    }
+  }
+}
