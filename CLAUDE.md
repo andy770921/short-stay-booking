@@ -137,4 +137,9 @@ Live URLs:
 Setup:
 - **Frontend**: set root directory `frontend`, auto-detected as Next.js
 - **Backend**: set root directory `backend`, runs as serverless function via `backend/api/index.ts`
+  (caches the bootstrapped Nest app instance across warm invocations)
 - Backend serverless limitations: cold starts, no WebSockets, 10s timeout
+- **Swagger on Vercel**: the default `@nestjs/swagger` UI assets don't survive serverless
+  bundling, so Swagger is served through a self-contained CDN-backed HTML shell
+  (`src/common/swagger-cdn.ts`) mounted by both `main.ts` and `api/index.ts`. Keep the two
+  `DocumentBuilder` configs in sync when editing either entry point.
