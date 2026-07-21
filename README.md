@@ -90,10 +90,10 @@ The frontend calls the backend via a typed API client (`frontend/src/lib/api-cli
 
 ## Production
 
-| App      | URL                                                 |
-| -------- | --------------------------------------------------- |
-| Frontend | https://claude-code-boilerplate-frontend.vercel.app |
-| Backend  | https://claude-code-boilerplate-backend.vercel.app  |
+| App      | URL                                    |
+| -------- | -------------------------------------- |
+| Frontend | https://kiwi-house.vercel.app/         |
+| Backend  | https://kiwi-house-service.vercel.app/ |
 
 ## Documentation
 

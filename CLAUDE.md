@@ -130,6 +130,11 @@ Located in `.claude/commands/[skill-name]/SKILL.md`. Replace `[TICKET]` with tic
 
 ## Deployment (Vercel)
 
+Live URLs:
+- **Frontend**: https://kiwi-house.vercel.app/
+- **Backend**: https://kiwi-house-service.vercel.app/ (Swagger UI at `/`, JSON at `/api-json`)
+
+Setup:
 - **Frontend**: set root directory `frontend`, auto-detected as Next.js
 - **Backend**: set root directory `backend`, runs as serverless function via `backend/api/index.ts`
 - Backend serverless limitations: cold starts, no WebSockets, 10s timeout
